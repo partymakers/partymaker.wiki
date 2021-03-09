@@ -1,7 +1,9 @@
-Party Makers
+Skład grupy: Kacper Węgrzynowski, Krzysztof Płaczek, Karyna Babenko
 
-Kacper Węgrzynowski, Krzysztof Płaczek, Karyna Babenko
+Temat projektu: Organizator przyjęć
 
-Aplikacja mobilna na Android
+Rodzaj aplikacji: mobilna
 
-Java
+Języki oprogramowania: Java
+
+Krótki opis funkcjonalności: 
