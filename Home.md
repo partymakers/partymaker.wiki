@@ -1,9 +1,13 @@
-Skład grupy: Kacper Węgrzynowski, Krzysztof Płaczek, Karyna Babenko
+# Skład grupy
+
+* Kacper Węgrzynowski
+* Krzysztof Płaczek
+* Karyna Babenko
 
 Temat projektu: Organizator przyjęć
 
-Rodzaj aplikacji: mobilna
+Rodzaj aplikacji: mobilna + backend
 
-Języki oprogramowania: Java
+Języki programowania: Java
 
 Krótki opis funkcjonalności: 
