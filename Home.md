@@ -24,11 +24,13 @@ Zadaniem aplikacji jest ułatwienie organizowania spotkań towarzyskich. Znajdzi
 
 #### Funkcje podstawowe
 
-* Test 1
-* Test 2
-* Test 3
+* Tworzenie szczegółowo opisanych przyjęć z różnymi opcjami wyboru parametrów
+* Aktualizacja parametrów przyjęcia po jego utworzeniu
+* Komunikator przyjęcia
+* Dodawanie parametrów, w którzych uczestnicy spotkania mogą zaznaczać swoje preferencje w ramach przyjęcia
+* Możliwość wysyłania powiadomień prosto na telefon przez organizatora
 
 #### Funkcje dodatkowe
 
-* Test 1
-* Test 2
+* Integracja z zewnętrznymi aplikacjami (Spotify)
+* Przekazywanie informacji o pogodzie oraz ruchu drogowym
